@@ -1,2 +1,2 @@
-- [Lista 1]()
-- [Lista 2]()
+- [Documentación](https://github.com/evenhold/four-leaves/wiki#colaborando-con-el-proyecto)
+- [Contribuyendo](https://github.com/evenhold/four-leaves/wiki#colaborando-con-el-proyecto)
