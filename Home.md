@@ -1,43 +1,45 @@
-Welcome to the four-leaves wiki!
+¡Bievenido a la wiki de Four leaves!
+===
 
+### Instalación y configuración de Git
 
-# Four Leaves
+Antes que nada, debemos tener instalado el sistema de control de versiones, por ello procedemos a instalar con los siguientes comandos.
+```sh
+four-leaves@me:~$ sudo apt update
+four-leaves@me:~$ sudo apt install git-core
+four-leaves@me:~$ git config --global user.name "testuser"
+four-leaves@me:~$ git config --global user.email "testuser@example.com"
+```
 
-- Crear estructura alternativa del repositorio.
-- Revisar el código: pug, stylus. Luego preguntar las dudas.
-- No haber con Intro a CC, no haber con un curso de linea de comandos de linux.
+### Descargando el proyecto
 
-Comenzar con un curso básico. Además de tutoriales para los ingresantes, manuales de iniciación, ~100 hojas.
+Ahora, con los permisos de colaborador que se les concedió, clonaremos el repositorio con la opción de descarga de submódulos que usaremos más adelante.
+```sh
+four-leaves@me:~$ git clone --recursive git@github.com:evenhold/four-leaves.git
+```
 
-Introducción a Linux::{comandos básicos, creación de carpetas, git, introducción a editores a textos}
+### Actualizando el proyecto
+Muy bien,
+```sh
+four-leaves@me:~$ git pull origin master	# Extracción y fusión
+four-leaves@me:~$ git fetch --all		# Extraer todas las ramas
+four-leaves@me:~$ git pull --all
+```
 
-Desarrollo web::{javascript, css, html}
+### Colaborando con el proyecto
 
-LaTeX::{texdoc, minted}
+```sh
+four-leaves@me:~$ git checkout -b pull-request-demo
+four-leaves@me:~$ git push origin pull-request-demo
+```
 
-## Cosas mínimas para dominar:
+### Construyendo el proyecto :green_book:
 
-- C/C++, LaTeX, Desarrollo Web básico, Git, Comandos básico en Linux (Python, R, etc.)
+```sh
+four-leaves@me:~$ chmod +x start.sh # Dando permisos al script
+four-leaves@me:~$ sh start.sh # Limpieza y compilación del manual.
+```
 
-## Manual de inicio
-
-Extensión de 120 páginas y orientado a los ingresantes.
-
-No va a contener C, pero sí LaTeX.
-
-1. Comandos básicos en Linux [Knowing your OS] (8 páginas)
-2. Git + GitHub (Markdown) (10 páginas)
-3. Descripción de los editores de propósito general (Emacs + Vim + Sublime + VSCode + Atom) (5 páginas)
-4. LaTeX + arara (20 páginas +- 1-3 páginas)
-5. Introducción a Desarrollo web: HTML, CSS y Javascript 5 + 5 + 3 = 13 páginas
-6. Preprocesadores: pug + stylus (HTML | CSS) (10 páginas)
-7. Node.JS (5 páginas)
-8. Express.JS + MongoDB (10 páginas)
-9. Algoritmos (Búsqueda u ordenación)
-
-Acabar en verano el libro y modificar el logo.
-
-## Distribución Deepin (después de la matrícula)
-
-- Versión para estudiante matemáticos
-- Versión para estudiantes en general. (lite)
+> :warning: En caso de obtener un error en la compilación debe crear un issue.
+> 
+> :bulb: Cualquier sugerencia es bievenida.
